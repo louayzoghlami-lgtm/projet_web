@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convertisseur d'unités : longueur, masse et température.">
+    <title>Convertisseur d'unités</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html" aria-label="Accueil du convertisseur">
+                <span class="logo-icon" aria-hidden="true">⇄</span>
+                <span>Convert<span class="logo-accent">+</span></span>
+            </a>
+            <p class="header-tagline">Un outil simple pour convertir vos unités</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro" aria-labelledby="f-page-title">
+            <p class="eyebrow">CONVERSION RAPIDE ET FACILE</p>
+            <h1 id="f-page-title">Convertisseur d'unités</h1>
+            <p class="intro-text">Choisissez une catégorie, saisissez une valeur et obtenez votre résultat instantanément.</p>
+        </section>
+
+        <section class="converter-card" aria-label="Outil de conversion">
+            <div class="category-area">
+                <label for="a-category">Catégorie de conversion</label>
+                <select id="a-category" name="a-category">
+                    <option value="length">Longueur</option>
+                    <option value="mass">Masse</option>
+                    <option value="temperature">Température</option>
+                </select>
+            </div>
+
+            <div class="value-area">
+                <label for="e-input-value">Valeur à convertir</label>
+                <input id="e-input-value" name="e-input-value" type="number" step="any" placeholder="Exemple : 10" inputmode="decimal">
+            </div>
+
+            <div class="units-row">
+                <div class="unit-field">
+                    <label for="c-from-unit">De</label>
+                    <select id="c-from-unit" name="c-from-unit"></select>
+                </div>
+
+                <button id="j-swap-button" class="j-swap-button" type="button" aria-label="Inverser les unités" title="Inverser les unités">
+                    <span aria-hidden="true">⇄</span>
+                    <span class="swap-text">Inverser</span>
+                </button>
+
+                <div class="unit-field">
+                    <label for="k-to-unit">Vers</label>
+                    <select id="k-to-unit" name="k-to-unit"></select>
+                </div>
+            </div>
+
+            <p id="b-error-message" class="b-error-message" role="alert" aria-live="polite"></p>
+
+            <section class="result-box" aria-live="polite" aria-atomic="true">
+                <p class="result-label">Résultat</p>
+                <p id="i-result-value" class="i-result-value">—</p>
+                <p id="h-result-description" class="h-result-description">Le résultat apparaîtra ici.</p>
+            </section>
+
+            <button id="g-reset-button" class="g-reset-button" type="button">Réinitialiser</button>
+        </section>
+
+        <section class="info-section" aria-labelledby="d-info-title">
+            <h2 id="d-info-title">Les catégories disponibles</h2>
+            <div class="info-grid">
+                <article class="info-item">
+                    <span class="info-icon" aria-hidden="true">↔</span>
+                    <h3>Longueur</h3>
+                    <p>Mètre, kilomètre, centimètre et millimètre.</p>
+                </article>
+                <article class="info-item">
+                    <span class="info-icon" aria-hidden="true">⚖</span>
+                    <h3>Masse</h3>
+                    <p>Kilogramme, gramme, milligramme et tonne.</p>
+                </article>
+                <article class="info-item">
+                    <span class="info-icon" aria-hidden="true">℃</span>
+                    <h3>Température</h3>
+                    <p>Celsius, Fahrenheit et Kelvin.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Projet 4 — Programmation Web · HTML, CSS et JavaScript</p>
+    </footer>
+</body>
+</html>
