@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskly - To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        
+        <aside class="sidebar">
+            <div class="logo">✦ Taskly</div>
+
+            <p class="menu-title">MENU</p>
+            <button class="menu-link active" data-page="tasks">▤ Mes tâches</button>
+            <button class="menu-link" data-page="calendar">▦ Calendrier</button>
+            <button class="menu-link" data-page="important">☆ Importantes</button>
+            <button class="menu-link" data-page="completed">✓ Terminées</button>
+
+            <div class="sidebar-bottom">
+                <div class="avatar">JD</div>
+                <div>
+                    <strong>Jordan Davis</strong>
+                    <small>Mon espace personnel</small>
+                </div>
+            </div>
+        </aside>
+
+        
+        <main class="main">
+
+            <header class="header">
+                <div>
+                    <p class="small-title">MON ESPACE DE TRAVAIL</p>
+                    <h1 id="pageTitle">Mes tâches</h1>
+                    <p class="subtitle">Organise ta journée et avance à ton rythme.</p>
+                </div>
+
+                <input type="search" id="searchInput" placeholder="Rechercher une tâche...">
+            </header>
+
+            
+            <section class="statistics">
+                <div class="stat-card">
+                    <p>Total des tâches</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Terminées</p>
+                    <h2 id="doneTasks">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>En cours</p>
+                    <h2 id="progressTasks">0</h2>
+                </div>
+                <div class="stat-card">
+                    <p>Importantes</p>
+                    <h2 id="importantTasks">0</h2>
+                </div>
+            </section>
+
+    
+            <section id="tasksPage" class="content-card">
+                <div class="section-header">
+                    <div>
+                        <h2 id="listTitle">Toutes les tâches</h2>
+                        <p class="muted">Gère tes activités facilement.</p>
+                    </div>
+                    <button class="main-button" id="addTaskButton">+ Nouvelle tâche</button>
+                </div>
+
+                <div class="filters">
+                    <input type="search" id="taskSearch" placeholder="Chercher...">
+                    <select id="priorityFilter">
+                        <option value="all">Toutes les priorités</option>
+                        <option value="Haute">Haute</option>
+                        <option value="Moyenne">Moyenne</option>
+                        <option value="Basse">Basse</option>
+                    </select>
+                    <select id="sortFilter">
+                        <option value="date">Trier par date</option>
+                        <option value="priority">Trier par priorité</option>
+                    </select>
+                </div>
+
+                <div id="taskList" class="task-list"></div>
+                <p id="emptyMessage" class="empty-message" hidden>Aucune tâche à afficher.</p>
+            </section>
+
+            
+            <section id="calendarPage" class="content-card" hidden>
+                <div class="section-header">
+                    <div>
+                        <h2>Calendrier</h2>
+                        <p class="muted">Retrouve tes tâches selon leur date.</p>
+                    </div>
+                    <div class="calendar-navigation">
+                        <button id="previousMonth">‹</button>
+                        <strong id="monthName"></strong>
+                        <button id="nextMonth">›</button>
+                    </div>
+                </div>
+                <div class="calendar-grid" id="calendarGrid"></div>
+            </section>
+
+        </main>
+    </div>
+
+    
+    <div class="modal-background" id="taskModal" hidden>
+        <form class="modal" id="taskForm">
+            <div class="modal-header">
+                <h2 id="formTitle">Nouvelle tâche</h2>
+                <button type="button" id="closeModal" class="close-button">×</button>
+            </div>
+
+            <label>
+                Nom de la tâche
+                <input type="text" id="taskName" placeholder="Exemple : Réviser le chapitre 1" required>
+            </label>
+
+            <label>
+                Description
+                <textarea id="taskDescription" rows="3" placeholder="Ajouter une description..."></textarea>
+            </label>
+
+            <div class="form-row">
+                <label>
+                    Date
+                    <input type="date" id="taskDate" required>
+                </label>
+
+                <label>
+                    Priorité
+                    <select id="taskPriority">
+                        <option value="Basse">Basse</option>
+                        <option value="Moyenne" selected>Moyenne</option>
+                        <option value="Haute">Haute</option>
+                    </select>
+                </label>
+            </div>
+
+            <label>
+                Statut
+                <select id="taskStatus">
+                    <option value="todo">À faire</option>
+                    <option value="progress">En cours</option>
+                    <option value="done">Terminée</option>
+                </select>
+            </label>
+
+            <div class="modal-buttons">
+                <button type="button" class="cancel-button" id="cancelButton">Annuler</button>
+                <button type="submit" class="main-button">Enregistrer</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
