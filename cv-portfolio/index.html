@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV – Prénom Nom</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="accueil">
+    <img src="images/photo.jpg" alt="Portrait de Prénom Nom">
+    <div>
+      <h1>Prénom Nom</h1>
+      <p>Étudiant à l’ESEN, passionné par le développement web.</p>
+    </div>
+  </header>
+  <nav>
+    <a href="#formation">Formation</a> <a href="#experiences">Expériences</a>
+    <a href="#competences">Compétences</a> <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button">Mode sombre</button>
+  </nav>
+  <main>
+    <section id="formation">
+      <h2>Formation</h2>
+      <p><strong>Depuis 2025</strong> : Licence, ESEN – La Manouba</p>
+      <p><strong>2025</strong> : Baccalauréat (à compléter)</p>
+    </section>
+    <section id="experiences">
+      <h2>Expériences et stages</h2>
+      <p>Stage d’été : entreprise, mission et dates à compléter.</p>
+    </section>
+    <section id="competences">
+      <h2>Compétences</h2>
+      <label for="html">HTML</label> <progress id="html" max="100" value="80"></progress>
+      <label for="css">CSS</label> <progress id="css" max="100" value="70"></progress>
+      <label for="js">JavaScript</label> <progress id="js" max="100" value="55"></progress>
+    </section>
+    <section id="projets">
+      <h2>Projets</h2>
+      <p>Site de restaurant</p>
+      <p>Application To-Do List</p>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text" required>
+        <span class="erreur" id="err-nom"></span>
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required>
+        <span class="erreur" id="err-email"></span>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+        <span class="erreur" id="err-message"></span>
+        <button type="submit">Envoyer</button>
+        <p id="ok" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <button id="haut" type="button" hidden>Retour en haut</button>
+  <footer><p>© 2026 Prénom Nom</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
