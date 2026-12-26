@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rock Paper Scissors game against the computer.">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="game-container">
+    <header class="page-header">
+      <h1>ROCK PAPER SCISSORS</h1>
+      <p>CHALLENGE THE COMPUTER</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-card">
+        <span>YOUR SCORE</span>
+        <strong id="e-player-score">00</strong>
+      </div>
+      <div class="score-card">
+        <span>COMPUTER</span>
+        <strong id="b-computer-score">00</strong>
+      </div>
+    </section>
+
+    <h2 class="move-title">MAKE YOUR MOVE!</h2>
+
+    <section class="choices" aria-label="Choose rock, paper or scissors">
+      <button class="choice-button rock" type="button" data-choice="rock">
+        <span class="choice-emoji" aria-hidden="true">✊</span>
+        <span>ROCK</span>
+      </button>
+      <button class="choice-button paper" type="button" data-choice="paper">
+        <span class="choice-emoji" aria-hidden="true">✋</span>
+        <span>PAPER</span>
+      </button>
+      <button class="choice-button scissors" type="button" data-choice="scissors">
+        <span class="choice-emoji" aria-hidden="true">✌️</span>
+        <span>SCISSORS</span>
+      </button>
+    </section>
+
+    <section class="result-card" aria-live="polite" aria-atomic="true">
+      <p class="result-label">GAME RESULT</p>
+      <h2 id="c-game-message">LET'S PLAY!</h2>
+      <p id="g-result-detail" class="g-result-detail">Choose rock, paper or scissors to start.</p>
+      <div class="round-details">
+        <p id="d-player-choice" class="round-line">YOUR CHOICE: —</p>
+        <p id="a-computer-choice" class="round-line">COMPUTER: —</p>
+      </div>
+    </section>
+
+    <button id="f-reset-button" class="play-again" type="button">PLAY AGAIN</button>
+  </main>
+</body>
+</html>
