@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Maison Acajou</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Lato&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#accueil">La Maison Acajou</a>
+    <button id="burger" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a> <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a> <a href="#reservation">Réserver</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <h1>La Maison Acajou</h1>
+      <p>Cuisine de bistrot et cocktails à la lueur des bougies.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="filtres">
+        <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+        <button type="button" data-filtre="entrees" aria-pressed="false">Entrées</button>
+        <button type="button" data-filtre="plats" aria-pressed="false">Plats</button>
+        <button type="button" data-filtre="boissons" aria-pressed="false">Boissons</button>
+        <button type="button" data-filtre="desserts" aria-pressed="false">Desserts</button>
+      </div>
+      <div class="plats">
+        <article data-cat="entrees"><img src="images/croquettes.jpg" alt="Croquettes croustillantes" loading="lazy"><h3>Croquettes croustillantes</h3><p class="prix">18 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-croquettes">Voir les ingrédients</button><p class="ingredients" id="ing-croquettes" hidden>Pommes de terre, fromage, chapelure, œuf, mayonnaise, ciboulette</p></article>
+        <article data-cat="entrees"><img src="images/escargots.jpg" alt="Escargots au beurre persillé" loading="lazy"><h3>Escargots au beurre persillé</h3><p class="prix">26 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-escargots">Voir les ingrédients</button><p class="ingredients" id="ing-escargots" hidden>Escargots, beurre, ail, persil</p></article>
+        <article data-cat="entrees"><img src="images/toasts.jpg" alt="Toasts au brie et jambon cru" loading="lazy"><h3>Toasts au brie et jambon cru</h3><p class="prix">22 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-toasts">Voir les ingrédients</button><p class="ingredients" id="ing-toasts" hidden>Pain, brie, jambon cru (porc), vinaigre balsamique, ciboulette, romarin</p></article>
+        <article data-cat="plats"><img src="images/poulpe.jpg" alt="Poulpe grillé, sauce safranée" loading="lazy"><h3>Poulpe grillé, sauce safranée</h3><p class="prix">48 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-poulpe">Voir les ingrédients</button><p class="ingredients" id="ing-poulpe" hidden>Poulpe, pommes de terre, tomates cerises, choux de Bruxelles, sauce safranée, estragon</p></article>
+        <article data-cat="plats"><img src="images/boeuf.jpg" alt="Filet de bœuf, sauce au vin" loading="lazy"><h3>Filet de bœuf, sauce au vin</h3><p class="prix">55 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-boeuf">Voir les ingrédients</button><p class="ingredients" id="ing-boeuf" hidden>Filet de bœuf, purée, maïs grillé, sauce au vin rouge, romarin</p></article>
+        <article data-cat="boissons"><img src="images/fruits-rouges.jpg" alt="Spritz aux fruits rouges" loading="lazy"><h3>Spritz aux fruits rouges</h3><p class="prix">16 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-fruits-rouges">Voir les ingrédients</button><p class="ingredients" id="ing-fruits-rouges" hidden>Vin pétillant, liqueur de fruits rouges, fraises, groseilles, myrtilles, sucre, glace</p></article>
+        <article data-cat="boissons"><img src="images/martini.jpg" alt="Martini aux olives" loading="lazy"><h3>Martini aux olives</h3><p class="prix">24 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-martini">Voir les ingrédients</button><p class="ingredients" id="ing-martini" hidden>Gin, vermouth sec, olives vertes</p></article>
+        <article data-cat="boissons"><img src="images/agrumes.jpg" alt="Margarita à l’orange grillée" loading="lazy"><h3>Margarita à l’orange grillée</h3><p class="prix">22 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-agrumes">Voir les ingrédients</button><p class="ingredients" id="ing-agrumes" hidden>Tequila, liqueur d’orange, citron vert, sel pimenté, orange grillée, romarin</p></article>
+        <article data-cat="boissons"><img src="images/duo.jpg" alt="Espresso ou passion martini" loading="lazy"><h3>Espresso ou passion martini</h3><p class="prix">25 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-duo">Voir les ingrédients</button><p class="ingredients" id="ing-duo" hidden>Espresso : vodka, liqueur de café, café. Passion : vodka, fruit de la passion, vanille, blanc d’œuf</p></article>
+        <article data-cat="desserts"><img src="images/matcha.jpg" alt="Fondant et glace au matcha" loading="lazy"><h3>Fondant et glace au matcha</h3><p class="prix">19 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-matcha">Voir les ingrédients</button><p class="ingredients" id="ing-matcha" hidden>Chocolat, thé matcha, lait, crème, sucre, œufs, beurre, farine, biscuit émietté</p></article>
+        <article data-cat="desserts"><img src="images/creme-brulee.jpg" alt="Crème brûlée aux framboises" loading="lazy"><h3>Crème brûlée aux framboises</h3><p class="prix">16 DT</p><button class="voir" type="button" aria-expanded="false" aria-controls="ing-creme-brulee">Voir les ingrédients</button><p class="ingredients" id="ing-creme-brulee" hidden>Crème, jaunes d’œufs, sucre, vanille, framboises</p></article>
+      </div>
+    </section>
+    <section id="apropos">
+      <div>
+        <h2>À propos</h2>
+        <p>Une salle feutrée et un comptoir en bois sombre pour prendre le temps de bien manger.</p>
+      </div>
+      <img src="images/bar.jpg" alt="Comptoir en bois et suspensions en laiton">
+    </section>
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text" required>
+        <span class="erreur" id="err-nom"></span>
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+        <span class="erreur" id="err-date"></span>
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" type="number" min="1" max="12" required>
+        <span class="erreur" id="err-personnes"></span>
+        <button class="bouton" type="submit">Réserver</button>
+        <p id="ok" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Mardi au dimanche, 12 h – 23 h</p>
+    <p>Tunis · <a href="tel:+21670000000">70 000 000</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

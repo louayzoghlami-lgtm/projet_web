@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Maison Acajou</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Lato&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#accueil">La Maison Acajou</a>
+    <button id="burger" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a> <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a> <a href="#reservation">Réserver</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <h1>La Maison Acajou</h1>
+      <p>Boiseries, lustres en cristal et cuisine méditerranéenne.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="filtres">
+        <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+        <button type="button" data-filtre="plats" aria-pressed="false">Plats</button>
+        <button type="button" data-filtre="boissons" aria-pressed="false">Boissons</button>
+        <button type="button" data-filtre="desserts" aria-pressed="false">Desserts</button>
+      </div>
+      <div class="plats">
+        <article data-cat="plats"><img src="images/menu1.svg" alt="Couscous à l’agneau"><h3>Couscous à l’agneau</h3><p class="prix">28 DT</p></article>
+        <article data-cat="plats"><img src="images/menu2.svg" alt="Daurade grillée"><h3>Daurade grillée</h3><p class="prix">35 DT</p></article>
+        <article data-cat="plats"><img src="images/menu3.svg" alt="Pâtes aux fruits de mer"><h3>Pâtes aux fruits de mer</h3><p class="prix">32 DT</p></article>
+        <article data-cat="boissons"><img src="images/menu4.svg" alt="Citronnade maison"><h3>Citronnade maison</h3><p class="prix">7 DT</p></article>
+        <article data-cat="boissons"><img src="images/menu5.svg" alt="Jus de fraise"><h3>Jus de fraise</h3><p class="prix">9 DT</p></article>
+        <article data-cat="boissons"><img src="images/menu6.svg" alt="Thé à la menthe"><h3>Thé à la menthe</h3><p class="prix">5 DT</p></article>
+        <article data-cat="desserts"><img src="images/menu7.svg" alt="Fondant au chocolat"><h3>Fondant au chocolat</h3><p class="prix">14 DT</p></article>
+        <article data-cat="desserts"><img src="images/menu8.svg" alt="Cheesecake aux fraises"><h3>Cheesecake aux fraises</h3><p class="prix">13 DT</p></article>
+        <article data-cat="desserts"><img src="images/menu9.svg" alt="Gâteau à la pistache"><h3>Gâteau à la pistache</h3><p class="prix">15 DT</p></article>
+      </div>
+    </section>
+    <section id="apropos">
+      <div>
+        <h2>À propos</h2>
+        <p>Une salle feutrée et un comptoir en bois sombre pour prendre le temps de bien manger.</p>
+      </div>
+      <img src="images/bar.jpg" alt="Comptoir en bois et suspensions en laiton">
+    </section>
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text" required>
+        <span class="erreur" id="err-nom"></span>
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+        <span class="erreur" id="err-date"></span>
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" type="number" min="1" max="12" required>
+        <span class="erreur" id="err-personnes"></span>
+        <button class="bouton" type="submit">Réserver</button>
+        <p id="ok" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Mardi au dimanche, 12 h – 23 h</p>
+    <p>Tunis · <a href="tel:+21670000000">70 000 000</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
